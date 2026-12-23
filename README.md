@@ -1,5 +1,7 @@
 # TitipO Data Pipeline — Divisi TitipO (Community Commerce)
 
+> **Core bisnis TitipO:** TitipO menghubungkan ibu rumah tangga dan siapa pun yang memasak di rumah dengan pedagang keliling yang mereka sukai dan percaya, untuk menitipkan belanjaan. [Selengkapnya](https://github.com/Coding-Skuy/TitipO-TownHall/blob/main/platform/versions/v1.0.1/BRD/00-ikhtisar.md).
+
 > Aliran event pesanan TitipO → Titeny (analitik).
 > TownHall: [TitipO-TownHall](https://github.com/Coding-Skuy/TitipO-TownHall).
 > Kontrak auth pola Lumbung: [Lumbung-TownHall](https://github.com/Coding-Skuy/Lumbung-TownHall) — JWT `aud=titipo`, service key `titipo→lumbung`.
